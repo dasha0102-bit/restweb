@@ -489,28 +489,15 @@ body {
 ```
 
 ## OUTPUT:
-![alt text](<Screenshot 2026-12-01 192259.png>) 
-![alt text](<Screenshot 2026-12-01 192314.png>) 
-![alt text](<Screenshot 2026-12-01 192342.png>) 
-![alt text](<Screenshot 2026-12-01 192353.png>)
-![alt text](<Screenshot 2026-12-01 192405.png>) 
-![alt text](<Screenshot 2026-12-01 192421.png>) 
-![alt text](<Screenshot 2026-12-01 192427.png>) 
-![alt text](<Screenshot 2026-12-01 192436.png>) 
-![alt text](<Screenshot 2026-12-01 192445.png>) 
-![alt text](<Screenshot 2026-12-01 192453.png>) 
-![alt text](<Screenshot 2026-12-01 192504.png>) 
-![alt text](<Screenshot 2026-12-01 192512.png>) 
-![alt text](<Screenshot 2026-12-01 192518.png>) 
-![alt text](<Screenshot 2026-12-01 192529.png>) 
-![alt text](<Screenshot 2026-12-01 192538.png>) 
-![alt text](<Screenshot 2026-12-01 192544.png>) 
-![alt text](<Screenshot 2026-12-01 192606.png>) 
-![alt text](<Screenshot 2026-12-01 192614.png>) 
-![alt text](<Screenshot 2026-12-01 192625.png>) 
-![alt text](<Screenshot 2026-12-01 192632.png>) 
-![alt text](<Screenshot 2026-12-01 192643.png>) 
-![alt text](<Screenshot 2026-12-01 192653.png>) 
-![alt text](<Screenshot 2026-12-01 192712.png>)
+<img width="1600" height="900" alt="3" src="https://github.com/user-attachments/assets/1bc1d241-e071-46fd-8c35-f239fbf7e124" />
+<img width="1600" height="900" alt="1" src="https://github.com/user-attachments/assets/46add19a-4498-4794-8a01-e70270cfc381" />
+<img width="1600" height="900" alt="2" src="https://github.com/user-attachments/assets/b2660444-7837-4f51-b86d-d6ee463ddeb2" />
+<img width="1600" height="900" alt="4" src="https://github.com/user-attachments/assets/f858b7c1-1f21-43bd-a64a-4c5d5854e34d" />
+
+
+
+
+
+
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
